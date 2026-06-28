@@ -13,8 +13,22 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Garry Prime Wheels - New Cars, Used Cars, VIP Numbers & Car Care Services",
-  description: "Your one-stop destination for new car sales, used cars, VIP numbers, insurance, and premium car care services in Sehpur Road. Founded by Gaurav Chauhan.",
+  title: "Garry Prime Wheels - New & Used Cars, Insurance, Car Care, VIP Numbers in Tilpat-Sehatpur",
+  description: "Complete auto care solutions in Tilpat-Sehatpur Road. New & used cars, VIP numbers, car insurance, ceramic coating, steam wash, and premium car care services. Call 97114 09097.",
+  keywords: "car care, new cars, used cars, VIP numbers, car insurance, ceramic coating, steam wash, Tilpat-Sehatpur, Sehpur Road, Faridabad, car wash, car polish, anti-rust treatment",
+  authors: [{ name: "Garry Prime Wheels" }],
+  creator: "Garry Prime Wheels",
+  publisher: "Garry Prime Wheels",
+  openGraph: {
+    title: "Garry Prime Wheels - Complete Auto Care Solutions",
+    description: "Your trusted partner for new & used cars, VIP numbers, insurance, and premium car care services in Tilpat-Sehatpur Road.",
+    type: "website",
+    locale: "en_IN",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({
